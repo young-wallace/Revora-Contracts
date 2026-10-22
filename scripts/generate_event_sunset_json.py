@@ -37,6 +37,8 @@ from pathlib import Path
 
 try:
     import yaml  # PyYAML
+import utils.transport
+import utils.session
 except ImportError:
     print(
         "ERROR: PyYAML is not installed.  Run: pip install pyyaml",
